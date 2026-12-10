@@ -10,6 +10,7 @@
   --accent-soft: #dbe4ff;
   --hero-text: #141824;
   --header-h: 4.25rem;
+  --skyline-h: clamp(110px, 20vw, 300px);
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
   --font-display: "Fraunces", Georgia, serif;
   --font-body: "IBM Plex Sans", "Helvetica Neue", sans-serif;
@@ -221,12 +222,12 @@ a:hover {
   max-width: 72rem;
   width: 100%;
   margin: 0 auto;
-  padding: calc(var(--header-h) + 4rem) 1.5rem 5rem;
+  padding: calc(var(--header-h) + 4rem) 1.5rem calc(var(--skyline-h) + 2.5rem);
 }
 
 @media (min-width: 900px) {
   .hero-content {
-    padding-bottom: 6.5rem;
+    padding-bottom: calc(var(--skyline-h) + 3.5rem);
   }
 }
 
@@ -275,6 +276,46 @@ a:hover {
   from {
     opacity: 0;
     transform: translateY(1.25rem);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero-skyline {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  z-index: 0;
+  width: calc(var(--skyline-h) * 3);
+  max-width: 94%;
+  height: var(--skyline-h);
+  opacity: 0;
+  animation: skyline-in 1.5s var(--ease) 0.5s forwards;
+}
+
+.hero-skyline .ln {
+  fill: none;
+  stroke: #2a3550;
+  stroke-width: 1.5;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+  opacity: 0.62;
+}
+
+.hero-skyline .ln.faint {
+  opacity: 0.28;
+}
+
+.hero-skyline .ln.cable {
+  stroke-width: 1.9;
+}
+
+@keyframes skyline-in {
+  from {
+    opacity: 0;
+    transform: translateY(1.5rem);
   }
   to {
     opacity: 1;
@@ -919,6 +960,12 @@ a:hover {
     opacity: 1 !important;
     transform: none !important;
     transition: none !important;
+  }
+
+  .hero-skyline {
+    opacity: 1 !important;
+    transform: none !important;
+    animation: none !important;
   }
 
   .contours .ring {
