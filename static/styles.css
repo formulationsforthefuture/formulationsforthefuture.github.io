@@ -730,7 +730,7 @@ main {
   padding: 3.5rem 0 4rem;
 }
 
-.page-section h3.sub {
+.page-section .sub {
   margin: 2.25rem 0 0.75rem;
   font-family: var(--font-display);
   font-size: 1.35rem;
@@ -739,12 +739,12 @@ main {
   letter-spacing: -0.015em;
 }
 
-.page-section h3.sub:first-of-type {
+.page-section .sub:first-of-type {
   margin-top: 0;
 }
 
 /* the two policy blocks: a notch smaller than the sections above them */
-.fineprint h3.sub {
+.fineprint .sub {
   font-size: 1.2rem;
 }
 
