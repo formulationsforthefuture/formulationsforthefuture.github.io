@@ -601,6 +601,12 @@ main {
   background: var(--accent);
 }
 
+.page-note {
+  margin: 0.55rem 0 0;
+  font-size: 0.95rem;
+  color: var(--muted);
+}
+
 .page-hero .section-inner.flush .page-lede {
   max-width: 52rem;
 }
