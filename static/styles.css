@@ -1,14 +1,14 @@
 :root {
-  --ink: #171a22;
-  --ink-soft: #3d4454;
-  --muted: #6b7285;
-  --paper: #f5f6f8;
-  --paper-2: #e9ecf2;
-  --line: #d3d8e2;
-  --accent: #1d4ed8;
-  --accent-deep: #1e3a8a;
-  --accent-soft: #dbe4ff;
-  --hero-text: #141824;
+  --ink: #1c1620;
+  --ink-soft: #4b3f49;
+  --muted: #786a74;
+  --paper: #f8f5f7;
+  --paper-2: #f0e8ed;
+  --line: #e1d4db;
+  --accent: #7d2a52;
+  --accent-deep: #541833;
+  --accent-soft: #f3dee8;
+  --hero-text: #1c1620;
   --header-h: 4.25rem;
   --skyline-h: clamp(110px, 20vw, 300px);
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
@@ -88,7 +88,7 @@ main {
   inset: 0 0 auto;
   z-index: 50;
   height: var(--header-h);
-  background: rgba(245, 246, 248, 0.92);
+  background: rgba(248, 245, 247, 0.92);
   backdrop-filter: blur(12px);
   transition: box-shadow 0.35s var(--ease);
 }
@@ -173,7 +173,7 @@ main {
   flex-direction: column;
   gap: 0.25rem;
   padding: 0.5rem 1.5rem 1.25rem;
-  background: rgba(245, 246, 248, 0.97);
+  background: rgba(248, 245, 247, 0.97);
   border-bottom: 1px solid var(--line);
 }
 
@@ -310,7 +310,7 @@ main {
 
 .hero-skyline .ln {
   fill: none;
-  stroke: #2a3550;
+  stroke: #4a2d3f;
   stroke-width: 1.5;
   stroke-linejoin: round;
   stroke-linecap: round;
@@ -339,7 +339,7 @@ main {
 /* Hero motif: nested level sets drawing outward from their basins */
 .contours .ring {
   fill: none;
-  stroke: #2a3550;
+  stroke: #4a2d3f;
   stroke-width: 1.15;
   stroke-linejoin: round;
   opacity: 0;
@@ -361,7 +361,7 @@ main {
 
 .crits .crit,
 .crits .spark {
-  fill: #1e3a8a;
+  fill: #541833;
   opacity: 0;
   transform-box: fill-box;
   transform-origin: center;
@@ -395,12 +395,12 @@ main {
 
 .btn-primary {
   background: var(--accent);
-  color: #f8faff;
+  color: #fdf7fa;
 }
 
 .btn-primary:hover {
   background: var(--accent-deep);
-  color: #f8faff;
+  color: #fdf7fa;
 }
 
 .btn-ghost {
@@ -410,7 +410,7 @@ main {
 }
 
 .btn-ghost:hover {
-  background: rgba(23, 26, 34, 0.06);
+  background: rgba(28, 22, 32, 0.06);
   color: var(--ink);
 }
 
@@ -553,7 +553,7 @@ main {
   background: #fff;
   border: 1px solid var(--line);
   border-top: 2px solid var(--accent);
-  box-shadow: 0 1px 2px rgba(23, 26, 34, 0.04), 0 8px 20px -12px rgba(23, 26, 34, 0.22);
+  box-shadow: 0 1px 2px rgba(28, 22, 32, 0.04), 0 8px 20px -12px rgba(28, 22, 32, 0.22);
 }
 
 .area-grid h3 {
@@ -668,7 +668,7 @@ main {
 
 .person-grid a:hover img {
   transform: translateY(-3px);
-  box-shadow: 0 10px 24px rgba(30, 58, 138, 0.18);
+  box-shadow: 0 10px 24px rgba(84, 24, 51, 0.18);
 }
 
 .person-grid h3 {
@@ -693,7 +693,7 @@ main {
 /* Subpages */
 .page-hero {
   padding: 3.5rem 0 2.5rem;
-  background: linear-gradient(165deg, #e9ecf2 0%, #dde3ef 55%, #cfd7e8 100%);
+  background: linear-gradient(165deg, #f0e8ed 0%, #e6d7e0 55%, #d6bfcd 100%);
 }
 
 .page-hero h1 {
@@ -912,12 +912,12 @@ main {
 }
 
 .schedule-table tbody tr:hover td {
-  background: rgba(29, 78, 216, 0.04);
+  background: rgba(125, 42, 82, 0.04);
 }
 
 .schedule-table .row-break td {
   color: var(--muted);
-  background: rgba(23, 26, 34, 0.03);
+  background: rgba(28, 22, 32, 0.03);
 }
 
 /* FAQ */
@@ -979,8 +979,8 @@ main {
 /* Footer */
 .site-footer {
   padding: 2.25rem 0;
-  background: #12151e;
-  color: #9aa3b5;
+  background: #1b1219;
+  color: #a99aa3;
 }
 
 .footer-inner {
@@ -1003,7 +1003,7 @@ main {
   margin: 0 0 0.35rem;
   font-family: var(--font-display);
   font-size: 1.1rem;
-  color: #eef1f7;
+  color: #f6eef2;
 }
 
 .footer-contact-label {
@@ -1012,22 +1012,22 @@ main {
   font-weight: 600;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: #eef1f7;
+  color: #f6eef2;
 }
 
 .footer-contact {
   margin: 0;
   font-size: 0.92rem;
-  color: #9aa3b5;
+  color: #a99aa3;
 }
 
 .footer-contact a {
-  color: #9aa3b5;
+  color: #a99aa3;
   text-decoration: none;
 }
 
 .footer-contact a:hover {
-  color: #eef1f7;
+  color: #f6eef2;
 }
 
 .site-footer p {
