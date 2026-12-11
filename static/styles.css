@@ -426,7 +426,12 @@ main {
 }
 
 .section-inner.narrow {
-  max-width: 42rem;
+  max-width: 58rem;
+}
+
+/* Speakers and Organizers: the title sits over a centred grid */
+.section-inner.centred {
+  text-align: center;
 }
 
 .section h2 {
@@ -537,7 +542,7 @@ main {
 }
 
 .page-hero .section-inner.flush .page-lede {
-  max-width: 42rem;
+  max-width: 52rem;
 }
 
 .people-note {
