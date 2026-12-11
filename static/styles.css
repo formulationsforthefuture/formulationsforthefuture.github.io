@@ -490,10 +490,10 @@ main {
 }
 
 .focus-list .q {
-  display: block;
-  margin-bottom: 0.3rem;
   font-style: italic;
   color: var(--ink);
+  /* italics lean into what follows, so buy the roman text a little air */
+  padding-right: 0.12em;
 }
 
 .focus-list .detail {
