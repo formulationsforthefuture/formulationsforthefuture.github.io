@@ -508,27 +508,24 @@ main {
 
 /* Research areas */
 .areas {
-  background: var(--paper-2);
-}
-
-.area-intro {
-  max-width: 58rem;
-  margin: 0 0 1.1rem;
+  background: #fff;
 }
 
 .area-grid {
   list-style: none;
-  margin: 1.75rem 0 0;
   padding: 0;
   display: grid;
   grid-template-columns: 1fr;
-  gap: 1.25rem;
+  column-gap: 1.25rem;
+  /* the vertical gap is carried by each card's own margin, so that the
+     shared rows below can stay gapless */
+  row-gap: 0;
+  margin: 1.75rem 0 -1.25rem;
 }
 
 @media (min-width: 680px) {
   .area-grid {
     grid-template-columns: repeat(2, 1fr);
-    gap: 1.25rem;
   }
 }
 
@@ -536,14 +533,27 @@ main {
 @media (min-width: 1020px) {
   .area-grid.cols-4 {
     grid-template-columns: repeat(4, 1fr);
-    gap: 1rem;
+    column-gap: 1rem;
+  }
+}
+
+/* one shared set of rows per row of cards, so the heading, the question and
+   the bullets each start on the same line across every card beside it */
+@supports (grid-template-rows: subgrid) {
+  .area-grid > li {
+    display: grid;
+    grid-template-rows: subgrid;
+    grid-row: span 3;
   }
 }
 
 .area-grid > li {
+  margin-bottom: 1.25rem;
   padding: 1.35rem 1.3rem 1.5rem;
-  background: var(--paper);
+  background: #fff;
+  border: 1px solid var(--line);
   border-top: 2px solid var(--accent);
+  box-shadow: 0 1px 2px rgba(23, 26, 34, 0.04), 0 8px 20px -12px rgba(23, 26, 34, 0.22);
 }
 
 .area-grid h3 {
