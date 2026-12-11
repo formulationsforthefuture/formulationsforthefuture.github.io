@@ -41,36 +41,61 @@
 
   <main id="main">
     <section class="page-hero">
-      <div class="section-inner narrow">
+      <div class="section-inner narrow centred">
         <h1>Call for Papers</h1>
-        <p class="page-lede">We invite submissions that offer conceptual insights or open new research directions for machine learning theory &mdash; new problem formulations, new abstractions, and sharper accounts of what existing frameworks do and do not capture.</p>
       </div>
     </section>
 
     <section class="section areas" id="areas" data-reveal>
-      <div class="section-inner narrow">
-        <h2>Research areas and topics</h2>
-        <p>
-          We focus on four broad research areas that span the field of ML and that we believe will
-          become increasingly important with the wide adoption of LLMs in society. Topics of interest
-          include but are not limited to:
+      <div class="section-inner">
+        <p class="area-intro">
+          We encourage submissions that offer conceptual insights or open new research directions
+          related to ML theory, rather than those whose main contribution is addressing the technical
+          difficulty of an existing, well-specified problem. We welcome work that identifies important
+          problems or phenomena that are not well understood, develops new formulations and
+          abstractions, or clarifies the scope and limitations of existing frameworks.
         </p>
-        <ul class="area-grid">
+        <p class="area-intro">Topics of interest include, but are not limited to:</p>
+        <ul class="area-grid cols-4">
           <li>
             <h3>Learning Theory and Generalization</h3>
-            <p>How should notions of learnability and complexity account for different forms of supervision, such as learning from preference feedback? What resources are required when learning extends across a sequence of tasks, as in continual learning with limited memory? Examples include computational models of learnability, interpolation and benign overfitting, and compression-based generalization bounds for language models.</p>
+            <p class="area-q">How should classical notions in learning theory evolve to account for modern learning settings?</p>
+            <ul>
+              <li>Models of learnability and notions of statistical and computational complexity.</li>
+              <li>Learning from different forms of supervision, such as preference feedback.</li>
+              <li>Continual learning and learning under resource constraints.</li>
+              <li>Generalization in overparameterized models and large language models.</li>
+            </ul>
           </li>
           <li>
             <h3>Representation Learning, Optimization, and Scaling</h3>
-            <p>What do models learn, and how do architecture, data, and optimization shape the representations and solutions they acquire? Which abstractions help us understand feature learning and training dynamics beyond convergence of the training loss? How do these processes change with scale, and when can insights from simplified models extend to larger systems?</p>
+            <p class="area-q">What do models learn, and what abstractions can help us understand how they learn it? When can insights from simplified settings extend to larger systems?</p>
+            <ul>
+              <li>Feature learning and emergence of structure in learned representations.</li>
+              <li>Role of architecture, data, and optimization in shaping learned solutions.</li>
+              <li>Implicit bias and training dynamics beyond convergence of the training loss.</li>
+              <li>Scaling laws, compute&ndash;data tradeoffs, and transfer of insights across scales.</li>
+            </ul>
           </li>
           <li>
             <h3>Societal Objectives and Guarantees</h3>
-            <p>Which formulations of privacy, fairness, calibration, interpretability, robustness, and safety and alignment capture properties we want learning systems to satisfy? What makes an abstraction faithful, useful, and mathematically productive? Which tradeoffs, counterexamples, or empirical observations would motivate revising existing definitions?</p>
+            <p class="area-q">How should we formulate the properties we want learning systems to satisfy? What makes a definition faithful to the underlying desiderata and mathematically useful?</p>
+            <ul>
+              <li>Notions of privacy, fairness, and calibration.</li>
+              <li>Formulations of interpretability, robustness, safety, and alignment.</li>
+              <li>Tradeoffs and incompatibilities between different desiderata.</li>
+              <li>Counterexamples and empirical investigations that motivate revisiting existing definitions.</li>
+            </ul>
           </li>
           <li>
             <h3>Game Theory and Multi-Agent Systems</h3>
-            <p>As AI agents are deployed increasingly more across various applications, we need to understand the various incentive structures that arise. What are new game theoretic formulations that capture multi-agentic settings? What optimization challenges do we have to address, e.g., in min-max optimization? How can we design mechanisms that will benefit humanity and not create risks?</p>
+            <p class="area-q">What new game-theoretic questions arise as AI agents are increasingly deployed across different applications?</p>
+            <ul>
+              <li>Models of interactions among AI agents and between agents and humans.</li>
+              <li>Incentive structures and notions of equilibrium.</li>
+              <li>Learning dynamics in games and multi-agent optimization.</li>
+              <li>Mechanism design for achieving desirable outcomes and mitigating risks.</li>
+            </ul>
           </li>
         </ul>
       </div>
