@@ -88,14 +88,14 @@ main {
   inset: 0 0 auto;
   z-index: 50;
   height: var(--header-h);
-  background: rgba(248, 245, 247, 0.92);
+  background: rgba(27, 18, 25, 0.94);
   backdrop-filter: blur(12px);
   transition: box-shadow 0.35s var(--ease);
 }
 
 /* the bar is always opaque; scrolling only adds the hairline under it */
 .site-header.is-scrolled {
-  box-shadow: 0 1px 0 var(--line);
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.14);
 }
 
 .header-inner {
@@ -118,16 +118,17 @@ main {
 .nav a {
   font-size: 0.92rem;
   font-weight: 500;
-  color: var(--ink-soft);
+  color: #c3b2bc;
   text-decoration: none;
+  transition: color 0.2s var(--ease);
 }
 
 .nav a:hover {
-  color: var(--ink);
+  color: #f6eef2;
 }
 
 .nav a[aria-current="page"] {
-  color: var(--ink);
+  color: #f6eef2;
 }
 
 .nav-cta {
@@ -156,7 +157,7 @@ main {
   display: block;
   width: 1.35rem;
   height: 1.5px;
-  background: var(--ink);
+  background: #f6eef2;
   transition: transform 0.3s var(--ease);
 }
 
@@ -173,8 +174,8 @@ main {
   flex-direction: column;
   gap: 0.25rem;
   padding: 0.5rem 1.5rem 1.25rem;
-  background: rgba(248, 245, 247, 0.97);
-  border-bottom: 1px solid var(--line);
+  background: rgba(27, 18, 25, 0.97);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
 }
 
 .mobile-nav[hidden] {
@@ -184,9 +185,9 @@ main {
 .mobile-nav a {
   padding: 0.75rem 0;
   font-weight: 500;
-  color: var(--ink);
+  color: #f6eef2;
   text-decoration: none;
-  border-bottom: 1px solid var(--paper-2);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
 }
 
 @media (min-width: 860px) {
