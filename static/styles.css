@@ -740,7 +740,17 @@ main {
 }
 
 .page-section h3.sub:first-of-type {
-  margin-top: 1.5rem;
+  margin-top: 0;
+}
+
+/* the two policy blocks: a notch smaller than the sections above them */
+.fineprint h3.sub {
+  font-size: 1.2rem;
+}
+
+.fineprint p {
+  font-size: 0.97rem;
+  color: var(--ink-soft);
 }
 
 .page-section h2 {
