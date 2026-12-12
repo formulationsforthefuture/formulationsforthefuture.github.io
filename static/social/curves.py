@@ -54,12 +54,18 @@ def field(seed=20270429):
 
 # faithful = the page's own stable values; bold = same geometry, readable when small
 THEMES = {
- 'faithful': dict(g1='#f2e9ef', g2='#e5d4e0', g3='#cbacc1', glow='#fbf7fa',
-                  ring='#4a2d3f', rw=1.8, ro=0.30, crit='#541833', co=0.92, so=0.40),
- 'bold':     dict(g1='#f4ecf1', g2='#e3d0dd', g3='#c49cb6', glow='#fdfafc',
-                  ring='#45283a', rw=4.6, ro=0.50, crit='#541833', co=0.95, so=0.55),
- 'dark':     dict(g1='#33203c', g2='#20141c', g3='#140d12', glow='#5a3550',
-                  ring='#e0b4cc', rw=4.4, ro=0.40, crit='#f0d6e4', co=0.92, so=0.45),
+ 'light':   dict(g1='#f4ecf1', g2='#e6d5e1', g3='#cdabc2', glow='#fdfafc',
+                 ring='#45283a', rw=4.6, ro=0.50, crit='#541833', co=0.95, so=0.55),
+ 'light2':  dict(g1='#f4ecf1', g2='#e6d5e1', g3='#cdabc2', glow='#fdfafc',
+                 ring='#45283a', rw=6.2, ro=0.55, crit='#541833', co=0.95, so=0.60),
+ 'light3':  dict(g1='#f4ecf1', g2='#e6d5e1', g3='#cdabc2', glow='#fdfafc',
+                 ring='#45283a', rw=8.0, ro=0.60, crit='#541833', co=0.95, so=0.65),
+ 'dark':    dict(g1='#33203c', g2='#20141c', g3='#140d12', glow='#5a3550',
+                 ring='#e0b4cc', rw=4.4, ro=0.40, crit='#f0d6e4', co=0.92, so=0.45),
+ 'dark2':   dict(g1='#33203c', g2='#20141c', g3='#140d12', glow='#5a3550',
+                 ring='#e0b4cc', rw=6.0, ro=0.45, crit='#f0d6e4', co=0.92, so=0.50),
+ 'dark3':   dict(g1='#33203c', g2='#20141c', g3='#140d12', glow='#5a3550',
+                 ring='#e0b4cc', rw=7.8, ro=0.50, crit='#f0d6e4', co=0.92, so=0.55),
 }
 
 def build(name):
