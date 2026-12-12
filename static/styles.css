@@ -14,6 +14,7 @@
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
   --font-display: "Fraunces", Georgia, serif;
   --font-body: "IBM Plex Sans", "Helvetica Neue", sans-serif;
+  --font-prose: "PT Serif", Georgia, "Times New Roman", serif;
 }
 
 *,
@@ -24,6 +25,19 @@
 
 html {
   scroll-behavior: smooth;
+}
+
+/* Prose: descriptive body copy is set in a text serif; headings stay in the
+   display serif and interface chrome stays in the sans. */
+.about p,
+.about .focus-list li,
+.areas p,
+.area-grid li,
+.page-section p,
+.page-section li,
+.date-list dt,
+.date-list dd {
+  font-family: var(--font-prose);
 }
 
 body {
