@@ -57,9 +57,9 @@ THEMES = {
  'faithful': dict(g1='#f2e9ef', g2='#e5d4e0', g3='#cbacc1', glow='#fbf7fa',
                   ring='#4a2d3f', rw=1.8, ro=0.30, crit='#541833', co=0.92, so=0.40),
  'bold':     dict(g1='#f4ecf1', g2='#e3d0dd', g3='#c49cb6', glow='#fdfafc',
-                  ring='#45283a', rw=3.4, ro=0.52, crit='#541833', co=0.95, so=0.55),
+                  ring='#45283a', rw=4.6, ro=0.50, crit='#541833', co=0.95, so=0.55),
  'dark':     dict(g1='#33203c', g2='#20141c', g3='#140d12', glow='#5a3550',
-                  ring='#e0b4cc', rw=3.2, ro=0.42, crit='#f0d6e4', co=0.92, so=0.45),
+                  ring='#e0b4cc', rw=4.4, ro=0.40, crit='#f0d6e4', co=0.92, so=0.45),
 }
 
 def build(name):
