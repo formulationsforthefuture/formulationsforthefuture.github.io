@@ -1027,27 +1027,26 @@ main {
   color: #f6eef2;
 }
 
-.footer-contact-label {
-  margin: 0 0 0.2rem;
-  font-size: 0.78rem;
-  font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: #f6eef2;
-}
-
 .footer-contact {
   margin: 0;
   font-size: 0.92rem;
   color: #a99aa3;
 }
 
-.footer-contact a {
+.footer-social {
+  margin: 0.3rem 0 0;
+  font-size: 0.92rem;
+  color: #a99aa3;
+}
+
+.footer-contact a,
+.footer-social a {
   color: #a99aa3;
   text-decoration: none;
 }
 
-.footer-contact a:hover {
+.footer-contact a:hover,
+.footer-social a:hover {
   color: #f6eef2;
 }
 
