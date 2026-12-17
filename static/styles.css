@@ -1030,24 +1030,29 @@ main {
 .footer-contact {
   margin: 0;
   font-size: 0.92rem;
-  color: #cfc2cb;
+  color: #f6eef2;
 }
 
 .footer-social {
   margin: 0.3rem 0 0;
   font-size: 0.92rem;
-  color: #cfc2cb;
+  color: #f6eef2;
+}
+
+.footer-contact .flabel,
+.footer-social .flabel {
+  font-weight: 600;
 }
 
 .footer-contact a,
 .footer-social a {
-  color: #cfc2cb;
+  color: #f6eef2;
   text-decoration: none;
 }
 
 .footer-contact a:hover,
 .footer-social a:hover {
-  color: #f6eef2;
+  text-decoration: underline;
 }
 
 .site-footer p {
