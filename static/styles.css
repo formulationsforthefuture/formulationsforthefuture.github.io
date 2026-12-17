@@ -1084,6 +1084,7 @@ main {
   .hero-meta,
   .hero h1,
   .hero-lede,
+  .hero-meta,
   .hero-actions,
   [data-reveal] {
     animation: none !important;
