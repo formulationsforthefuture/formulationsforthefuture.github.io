@@ -1030,18 +1030,18 @@ main {
 .footer-contact {
   margin: 0;
   font-size: 0.92rem;
-  color: #a99aa3;
+  color: #cfc2cb;
 }
 
 .footer-social {
   margin: 0.3rem 0 0;
   font-size: 0.92rem;
-  color: #a99aa3;
+  color: #cfc2cb;
 }
 
 .footer-contact a,
 .footer-social a {
-  color: #a99aa3;
+  color: #cfc2cb;
   text-decoration: none;
 }
 
